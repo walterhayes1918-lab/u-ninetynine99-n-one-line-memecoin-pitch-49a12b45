@@ -12,8 +12,9 @@ import os
 import shutil
 
 ENTRY = (
-    "$REGRET -- the coin you buy the morning after you sold too early. "
-    "Its whitepaper is one word, 'again', printed forty times."
+    "$REFUND -- the first memecoin with a money-back guarantee, "
+    "redeemable only in the coin itself, at whatever price it happens "
+    "to be when you ask."
 )
 
 
